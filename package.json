@@ -1,0 +1,12 @@
+{
+  "name": "library-core-components-checkpoint",
+  "version": "1.0.0",
+  "description": "Core components of a library management system in JavaScript (ES modules, Factory, Strategy, Observer, dependency injection)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/"
+  },
+  "license": "ISC"
+}
